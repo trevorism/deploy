@@ -1,6 +1,6 @@
 runtime: java25
 service: deploy
-entrypoint: java -jar deploy-all.jar
+entrypoint: java -XX:TieredStopAtLevel=1 -XX:AOTCache=app.aot -jar deploy-all.jar
 handlers:
   - url: /.*
     secure: always
